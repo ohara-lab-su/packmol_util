@@ -3,7 +3,6 @@
 Li3PO4 の Packmol 初期構造作成に使う補助クラスである。
 """
 
-from __future__ import annotations
 
 import math
 import subprocess

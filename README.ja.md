@@ -75,7 +75,7 @@ Packmol 入力・XYZ・ログと `POSCAR`、`POSCAR.vasp` が生成されます�
 
 ## 付属スクリプト・サンプルのインストール
 
-`pip install packmol-util` 後、任意の作業ディレクトリで次のコマンドを実行できます。
+導入後、任意の作業ディレクトリで次のコマンドを実行できます。
 
 ```sh
 packmol_util install scripts

@@ -48,6 +48,12 @@ src/
         └── make_FeSiB.py
 ```
 
+## Installation
+
+```sh
+pip install packmol-util
+```
+
 ## Example
 
 ```python
@@ -76,7 +82,7 @@ The Packmol executable must be installed separately. See the [English tutorial](
 
 ## Installing bundled scripts and examples
 
-After `pip install packmol-util`, run the following commands in the working directory where you want the files:
+Run these commands in the directory where you want the files:
 
 ```sh
 packmol_util install scripts
