@@ -3,7 +3,6 @@
 Packmol の入力ファイルを構築するための補助クラスである。
 """
 
-from __future__ import annotations
 
 from typing import Dict
 from typing import List

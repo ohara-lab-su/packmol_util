@@ -1,7 +1,7 @@
 """packmol_util に付属するスクリプトとサンプルの配置機能。"""
 
-from __future__ import annotations
 
+from typing import List, Optional, Tuple, Union
 import argparse
 import shutil
 import sys
@@ -21,7 +21,7 @@ def _source_directory(kind: str) -> Path:
     return source
 
 
-def install(kind: str, *, destination: str | Path = ".", force: bool = False) -> tuple[int, int]:
+def install(kind: str, *, destination: Union[str, Path] = ".", force: bool = False) -> Tuple[int, int]:
     """配布ファイルをカレントディレクトリへ再帰的にコピーする。
 
     同名ファイルは既定で保持する。force=True の場合のみ上書きする。
@@ -52,7 +52,7 @@ def install(kind: str, *, destination: str | Path = ".", force: bool = False) ->
     return copied, skipped
 
 
-def main(argv: list[str] | None = None) -> int:
+def main(argv: Optional[List[str]] = None) -> int:
     parser = argparse.ArgumentParser(prog="packmol_util")
     sub = parser.add_subparsers(dest="command", required=True)
     command = sub.add_parser("install", help="付属スクリプトまたはサンプルを配置")

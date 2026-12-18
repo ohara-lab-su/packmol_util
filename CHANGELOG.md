@@ -3,6 +3,51 @@
 [![en](https://img.shields.io/badge/lang-en-red.svg)](https://github.com/ohara-lab-su/packmol_util/blob/main/CHANGELOG.md)
 [![ja](https://img.shields.io/badge/lang-ja-yellow.svg)](https://github.com/ohara-lab-su/packmol_util/blob/main/CHANGELOG.ja.md)
 
+[![GitHub](https://img.shields.io/badge/GitHub-ohara--lab--su%2Fpackmol_util-181717?logo=github)](https://github.com/ohara-lab-su/packmol_util/)
+[![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-Documentation-222222?logo=githubpages&logoColor=white)](https://ohara-lab-su.github.io/packmol_util/en/)
+[![Ohara Lab](https://img.shields.io/badge/Ohara%20Lab-Home-4B5563?logo=homeassistant&logoColor=white)](https://ohara-lab-su.github.io/index.en.html)
+
+## 2026.12.18, v0.2.12
+
+- Removed postponed annotation evaluation from the installer and the legacy
+  Li3PO4 example. The installer now uses types from `typing` for its arguments
+  and return values. Python 3.10 or later is still required. File overwrite
+  rules and calculation steps are unchanged.
+- Aligned the package version with the GitHub tag. Users can upgrade directly
+  from 0.2.10 on PyPI.
+
+## 2026.11.01, v0.2.11
+
+- Added acknowledgment guidance to the README and documentation. The package
+  version remained 0.2.10 at this tag, so PyPI has no 0.2.11 release.
+
+## 2026.10.31, v0.2.10
+
+- Added documentation and repository links to the package metadata. Excluded
+  calculation results and generated input files from the bundled examples.
+
+## 2026.10.29, v0.2.9
+
+- Added `packmol_util install scripts` and `packmol_util install example`.
+  Use `--force` only to overwrite existing files.
+
+## 2026.10.28, v0.2.8
+
+- Documented Packmol installation and input syntax in the tutorial.
+
+## 2026.10.24, v0.2.7
+
+- Added tutorials, design notes and references in Japanese and English.
+
+## 2026.10.19, v0.2.6
+
+- Standardized the distribution name as `packmol-util`. The import name
+  remains `packmol_util`.
+
+## 2026.10.08, v0.2.5
+
+- Added the license.
+
 ## 2026.10.07, v0.2.4
 
 - Minor adjustments for public release

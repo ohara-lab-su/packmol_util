@@ -3,6 +3,44 @@
 [![en](https://img.shields.io/badge/lang-en-red.svg)](https://github.com/ohara-lab-su/packmol_util/blob/main/CHANGELOG.md)
 [![ja](https://img.shields.io/badge/lang-ja-yellow.svg)](https://github.com/ohara-lab-su/packmol_util/blob/main/CHANGELOG.ja.md)
 
+[![GitHub](https://img.shields.io/badge/GitHub-ohara--lab--su%2Fpackmol_util-181717?logo=github)](https://github.com/ohara-lab-su/packmol_util/)
+[![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-Documentation-222222?logo=githubpages&logoColor=white)](https://ohara-lab-su.github.io/packmol_util/ja/)
+[![Ohara Lab](https://img.shields.io/badge/Ohara%20Lab-Home-4B5563?logo=homeassistant&logoColor=white)](https://ohara-lab-su.github.io/)
+
+## 2026.12.18, v0.2.12
+
+- 付属ファイルの配置コマンドと Li3PO4 の旧例で型注釈の遅延評価を外し、
+  配置コマンドの引数と戻り値を `typing` の型で表しました。
+  Python 3.10 以上という条件、既存ファイルの扱い、計算手順は変わりません。
+- 配布版を GitHub タグに合わせました。PyPI の 0.2.10 から直接更新できます。
+
+## 2026.11.01, v0.2.11
+
+- README と公開文書に謝辞の案内を追加しました。
+  このタグの配布設定は 0.2.10 のままで、PyPI に 0.2.11 はありません。
+
+## 2026.10.31, v0.2.10
+
+- 配布情報に文書とリポジトリへのリンクを追加し、サンプルの同梱対象から
+  計算結果や生成した入力ファイルを除きました。
+
+## 2026.10.29, v0.2.9
+
+- `packmol_util install scripts` と `packmol_util install example` を追加しました。
+  既存ファイルを上書きする場合だけ `--force` を指定します。
+
+## 2026.10.28, v0.2.8
+
+- Packmol 本体の導入手順と入力形式の説明をチュートリアルに追加しました。
+
+## 2026.10.24, v0.2.7
+
+- 日英のチュートリアル、設計解説、リファレンスを追加しました。
+
+## 2026.10.19, v0.2.6
+
+- 配布名を `packmol-util` に統一しました。import 名は `packmol_util` のままです。
+
 ## 2026.10.08, v0.2.5
 
 - LICENSE 追加
