@@ -7,6 +7,12 @@
 [![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-Documentation-222222?logo=githubpages&logoColor=white)](https://ohara-lab-su.github.io/packmol_util/ja/)
 [![Ohara Lab](https://img.shields.io/badge/Ohara%20Lab-Home-4B5563?logo=homeassistant&logoColor=white)](https://ohara-lab-su.github.io/)
 
+## v0.2.13 (2026-12-22)
+
+- パッケージの `__version__` と `version.py` の `version()` で、
+  インストールした配布物の版を取得できる。版番号は pyproject.toml で管理する。
+  <!-- modified by Kengo NAKADA (kengo.nakada@gmail.com) -->
+
 ## 2026.12.18, v0.2.12
 
 - 付属ファイルの配置コマンドと Li3PO4 の旧例で型注釈の遅延評価を外し、
