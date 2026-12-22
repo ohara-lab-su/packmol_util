@@ -1,4 +1,5 @@
-#!/usr/bin/env python3
+#!/usr/bin/env python
+# modified by K.NAKADA (kengo.nakada@gmail.com,kengo.nakada@mat.shimane-u.ac.jp)
 """
 材料依存のテンプレート構造を準備する補助関数。
 Packmol クラス本体へ材料専用処理を入れないために分離する。
