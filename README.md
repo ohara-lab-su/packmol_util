@@ -105,3 +105,5 @@ If you find this software helpful in your research, we would be grateful if you 
 ## Author
 
 K.NAKADA (kengo.nakada@gmail.com,kengo.nakada@mat.shimane-u.ac.jp)
+
+K.OHARA (ohara@mat.shimane-u.ac.jp)
