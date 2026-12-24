@@ -13,3 +13,4 @@ work/
 *.egg-info/
 *.pyc
 *.py[cod]
+/update_*.sh
