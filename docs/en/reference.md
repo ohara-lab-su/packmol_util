@@ -2,9 +2,12 @@
 
 [![en](https://img.shields.io/badge/lang-en-red.svg)](https://ohara-lab-su.github.io/packmol_util/en/reference.html) [![ja](https://img.shields.io/badge/lang-ja-yellow.svg)](https://ohara-lab-su.github.io/packmol_util/ja/reference.html)
 
-This page describes the responsibilities of the main components for users.
+`AmorphousBuilder` calculates the edge of a cubic cell from the composition,
+atom count and density. Packmol places atoms or molecules inside the cell.
 
-The complete generated listing of classes, methods, arguments, type annotations, and docstrings is available at {doc}`api/modules`.
+With `build("Li3PO4")`, the input is `Li3PO4_packmol.inp`, the coordinates
+are written to `Li3PO4_packmol.xyz` and the run log is `Li3PO4_packmol.log`.
+See {doc}`api/modules` for methods, parameters and types.
 
 ## `AmorphousBuilder`
 
