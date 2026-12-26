@@ -2,13 +2,16 @@
 
 [![en](https://img.shields.io/badge/lang-en-red.svg)](https://ohara-lab-su.github.io/packmol_util/en/reference.html) [![ja](https://img.shields.io/badge/lang-ja-yellow.svg)](https://ohara-lab-su.github.io/packmol_util/ja/reference.html)
 
-このページは主要コンポーネントの役割を人間向けに整理したものです。
+`AmorphousBuilder` は元素の組成比、原子数、密度から立方セルの一辺を求め、
+Packmol で原子や分子を配置する。
 
-クラス、メソッド、引数、型注釈、docstring の完全な一覧は {doc}`api/modules` に自動生成されます。
+`build("Li3PO4")` では、入力が `Li3PO4_packmol.inp`、配置結果が
+`Li3PO4_packmol.xyz`、実行記録が `Li3PO4_packmol.log` になる。
+各クラスのメソッド、引数、型は {doc}`api/modules` に記載している。
 
 ## `AmorphousBuilder`
 
-構造生成全体をまとめる高レベル I/F です。
+組成を決めてから POSCAR を得るまでの一連の処理を行う。
 
 主な役割:
 
