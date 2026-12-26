@@ -101,11 +101,11 @@ The multiplier is available as `builder.multiplier` and can be used to determine
 
 ## Determining the cell size from density
 
-The relationship between number density \(\rho_N\), total atom count \(N\), and cubic cell edge length \(L\) is:
+The relationship between number density $\rho_N$, total atom count $N$, and cubic cell edge length $L$ is:
 
-\[
+$$
 L = \left(\frac{N}{\rho_N}\right)^{1/3}
-\]
+$$
 
 If mass density is specified, the mean atomic mass is calculated from the composition and used to convert mass density to number density before determining the cell size.
 
